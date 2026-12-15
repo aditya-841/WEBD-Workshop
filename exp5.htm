@@ -1,0 +1,82 @@
+<html>
+    <head>
+        <title>
+            Student Registration Form
+        </title>
+    </head>
+    <body>
+        <h1 align="center">
+            Student Registration Form
+        </h1>
+        <hr>
+        <br>
+        <form method="post" action="submit.html" align="center">
+            <div>
+                <label for="Full Nme">Full Name :</label>
+                <input type="text" name="Full Name" placeholder="Enter Your Full Name" required>
+            </div>
+            <br>
+            <div>
+                <label for="Email">E-Mail :</label>
+                <input type="text" name="Email" placeholder="Enter Your E-Mail Address" required>
+            </div>
+            <br>
+            <div>
+                <label for="Password">Password :</label>
+                <input type="password" name="Password" placeholder="Enter Password" required >
+            </div>
+            <br>
+            <div>
+                <label for="Gender">Gender :</label>
+                <input type="radio" name="Gender" value="male" required>Male
+                <input type="radio" name="Gender" value="Female" required>Female
+                <input type="radio" name="Gender" value="other" required>Other
+            </div>
+            <br>
+            <div>
+                <label for="Course">Course :</label>
+                <select name="Course" id="Course">
+                    <option value="Course">
+                        Select Course
+                    </option>
+                    <option value="BTech">
+                        BTech
+                    </option>
+                    <option value="MTech">
+                        MTech
+                    </option>
+                    <option value="BCA">
+                        BCA
+                    </option>
+                    <option value="MCA">
+                        MCA
+                    </option>
+                    <option value="MBA">
+                        MBA
+                    </option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="Contact No.">Contact No. :</label>
+                <input type="tel" name="Contact" placeholder="Enter Your Phone No." required>
+            </div>
+            <br>
+            <div>
+                <label for="Address">Address :</label>
+                <br>
+                <textarea name="Address" rows="4" cols="40" placeholder="Enter Your Address" id="Address"></textarea>
+            </div>
+            <br>
+            <div>
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+            </div>
+        </form>
+        <hr>
+        <br>
+        <footer align="center">
+            &copy; 2026 Aditya Tripathi 2026B01010128
+        </footer>
+    </body>
+</html>
