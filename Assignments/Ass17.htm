@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Assignment-17</title>
+    </head>
+    <body>
+        <form action="submit.php" method="post">
+            <input type="text" name="fullname" placeholder="Full name" required size="40">
+            <br><br>
+            <input type="email" name="email" placeholder="you@college.edu" required size="40">
+            <br><br>
+            <input type="tel" name="mobile" placeholder="10-didt mobile" pattern="[0-9]{10}" title="Enter exactly 10 digit." required size="40">
+            <br><br>
+            <input type="password" name="password" placeholder="Min 6 Characters" minlength="6" required size="40">
+            <br><br>
+            <input type="number" name="age" placeholder="Age (17-30)" min="17" max="30" required>
+            <br><br>
+            <button type="submit">Register</button>
+        </form>
+    </body>
+</html>
